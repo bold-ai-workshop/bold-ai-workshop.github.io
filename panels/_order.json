@@ -17,7 +17,7 @@
   {
     "file": "cfp",
     "label": "CALL FOR PAPERS",
-    "hidden": true
+    "hidden": false
   },
   {
     "file": "panel",

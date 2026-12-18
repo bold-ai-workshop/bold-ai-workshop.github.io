@@ -313,6 +313,23 @@
   .tl .what{color:var(--muted); font-size:13px; margin-top:1px}
   .tl.hot .what{color:var(--cyan)}
   .note{margin-top:16px; font-size:12.5px; color:var(--faint); font-family:"IBM Plex Mono",monospace; letter-spacing:.02em}
+  /* call-for-papers page */
+  .back-link{display:inline-block; margin-bottom:22px; font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--muted); text-decoration:none}
+  .back-link:hover{color:var(--cyan)}
+  .sec-head p a, .note a{color:var(--cyan)}
+  .format-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+  .format-card{display:flex; flex-direction:column; gap:12px; align-items:flex-start;
+    border:1px solid var(--line); border-radius:14px; padding:26px 26px 28px; background:var(--card-bg)}
+  .format-top{display:flex; justify-content:space-between; align-items:baseline; width:100%; gap:12px}
+  .format-tag{font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--cyan)}
+  .format-len{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--amber); white-space:nowrap}
+  .format-card h3{font-size:22px; font-weight:600}
+  .format-card p{color:var(--muted); font-size:14.5px; flex:1; margin-bottom:8px}
+  .cfp-list{list-style:none; padding:0; display:flex; flex-direction:column; gap:12px}
+  .cfp-list li{position:relative; padding-left:22px; color:var(--muted); font-size:15.5px}
+  .cfp-list li::before{content:""; position:absolute; left:0; top:.62em; width:7px; height:7px; border-radius:50%; background:var(--cyan)}
+  @media (max-width:760px){ .format-grid{grid-template-columns:1fr} }
+
   .est{font-family:"IBM Plex Mono",monospace; font-size:.68em; font-weight:500; text-transform:uppercase; letter-spacing:.08em; color:var(--faint); margin-left:.5em}
 
   .people{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
